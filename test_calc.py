@@ -1,5 +1,5 @@
 import unittest
-from calc import add, negate, subtract
+from calc import add, keep, negate, subtract
 
 
 class AddTest(unittest.TestCase):
@@ -15,3 +15,8 @@ class SubtractTest(unittest.TestCase):
 class NegateTest(unittest.TestCase):
     def test_negate(self):
         self.assertEqual(negate(5), -5)
+
+
+class KeepTest(unittest.TestCase):
+    def test_keep(self):
+        self.assertEqual(keep(5), 5)
