@@ -16,3 +16,7 @@ def keep(a):
 
 def multiply(a, b):
     return a * b
+
+
+def identity(a):
+    return a
