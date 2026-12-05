@@ -12,3 +12,7 @@ def negate(a):
 
 def keep(a):
     return negate(negate(a))
+
+
+def multiply(a, b):
+    return a * b
