@@ -8,3 +8,7 @@ def subtract(a, b):
 
 def negate(a):
     return subtract(0, a)
+
+
+def keep(a):
+    return negate(negate(a))
