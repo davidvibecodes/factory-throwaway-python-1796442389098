@@ -1,5 +1,5 @@
 import unittest
-from calc import add, keep, multiply, negate, subtract
+from calc import add, keep, multiply, negate, same, subtract
 
 
 class AddTest(unittest.TestCase):
@@ -25,3 +25,8 @@ class KeepTest(unittest.TestCase):
 class MultiplyTest(unittest.TestCase):
     def test_multiply(self):
         self.assertEqual(multiply(3, 4), 12)
+
+
+class SameTest(unittest.TestCase):
+    def test_same(self):
+        self.assertEqual(same(7), 7)
